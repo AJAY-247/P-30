@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P-30 | Calculator</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body><main class="calculator">
+<p class="eyebrow">P-30 · PROJECT 01</p><h1>Calculator</h1><p class="subtitle">A simple Python-powered calculator.</p>
+<label for="first">First number</label><input id="first" type="number" step="any" placeholder="Enter a number">
+<label for="operator">Operation</label><select id="operator"><option value="+">Addition (+)</option><option value="-">Subtraction (−)</option><option value="*">Multiplication (×)</option><option value="/">Division (÷)</option></select>
+<label for="second">Second number</label><input id="second" type="number" step="any" placeholder="Enter a number">
+<button id="calculate">Calculate</button><p id="result" role="status" aria-live="polite">Your result will appear here.</p>
+</main><script src="{{ url_for('static', filename='app.js') }}"></script></body></html>
